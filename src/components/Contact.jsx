@@ -44,7 +44,7 @@ function Contact() {
 
                 <a
                   className="social-link"
-                  href="https://github.com"
+                  href="https://github.com/Kimfaza"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="GitHub"

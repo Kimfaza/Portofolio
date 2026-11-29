@@ -12,8 +12,8 @@ const projects = [
     link: "View Project",
     url: "#projects",
     image:
-      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=1000&q=85",
-    alt: "Tanaman hias dalam ruangan",
+      "/images/project1.png",
+    alt: "Website Sleman Mart",
   },
   {
     category: "UI/UX",
@@ -22,10 +22,10 @@ const projects = [
     description:
       "Aplikasi mobile untuk memudahkan pengguna dalam mencari lokasi dan navigasi",
     link: "View Project",
-    url: "#projects",
+    url: "https://www.figma.com/proto/VXKvMRLWNP1lEHUaUwWMpz/Navismart_Portofolio?node-id=1-13421&p=f&t=NEPMokGJPIRAlMRo-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A11082&show-proto-sidebar=1",
     image:
-      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85",
-    alt: "Laptop di atas meja kerja",
+      "/images/project2.jpg",
+    alt: "UI/UX Navismart",
   },
   {
     category: "Website",
@@ -35,7 +35,7 @@ const projects = [
       "Website untuk toko bunga yang menyediakan berbagai jenis bunga dan layanan",
     link: "View Project",
     url: "https://florist-react.vercel.app",
-    image: "/images/hd.jpg",
+    image: "/images/project3.jpg",
     alt: "Website Florist Latopia",
   },
 ];
