@@ -10,7 +10,7 @@ const projects = [
     description:
       "Platform e-commerce untuk memudahkan pembelian produk UMKM di Sleman",
     link: "View Project",
-    url: "#projects",
+    url: "https://slemanmart-react.vercel.app/",
     image:
       "/images/project1.png",
     alt: "Website Sleman Mart",
